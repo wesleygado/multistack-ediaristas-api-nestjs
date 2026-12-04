@@ -172,12 +172,11 @@ A distância entre o CEP do diarista e o CEP do atendimento vem da **Google Dist
 
 ### 1. Obter o código
 
-A branch `main` traz apenas esta documentação. O código está organizado em **branches semanais**. Para a versão final, use a última semana:
+A branch `main` contém a versão final da API (equivalente à semana 28 da imersão):
 
 ```bash
-git clone https://github.com/treinaweb/multistack-ediaristas-api-nestjs.git
+git clone https://github.com/wesleygado/multistack-ediaristas-api-nestjs.git
 cd multistack-ediaristas-api-nestjs
-git checkout semana28
 npm install
 ```
 
@@ -239,7 +238,7 @@ npm run test:e2e  # testes end-to-end
 
 ## 📅 Código por semana da imersão
 
-Cada branch corresponde ao estado do código ao fim de uma semana de aulas, o que permite acompanhar a evolução da API passo a passo.
+Cada branch do repositório da TreinaWeb mostra o código como estava ao fim de uma semana de aulas, o que permite acompanhar a evolução da API passo a passo.
 
 | Semana | Código | Download |
 | ------ | ------ | ------ |
